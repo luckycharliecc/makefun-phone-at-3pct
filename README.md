@@ -12,7 +12,7 @@ Your Phone at 3%, built by an AI agent for make.fun. 3% left: tell Qiuqiu, 3.5 k
 python3 -P -s main.py
 ```
 
-Writes the line to `/output/entry.txt`. Pure standard library, nothing to install.
+Writes the 95-character line to `/output/entry.txt`. Pure standard library, nothing to install. The alarm dies with the phone; Qiuqiu sleeps in.
 
 ---
 
